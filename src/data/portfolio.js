@@ -3,7 +3,7 @@ export const personal = {
   title: "Lead Software Engineer",
   tagline: "8+ Years Building Reliable, Production-Grade Software",
   bio: "Lead Software Engineer with 8+ years of experience shipping production software across e-commerce, fintech, healthcare, and enterprise domains. Focused on backend systems, technical leadership, and delivering reliable solutions that meet real organizational needs.",
-  email: "zaymaungmaungmyint.info@gmail.com",
+  email: "zay.myint.mm@gmail.com",
   github: "https://github.com/zaymgmgmyint",
   location: "Thailand",
 };
@@ -15,7 +15,7 @@ export const skills = [
   },
   {
     category: "Web Technologies",
-    items: ["HTML", "CSS", "Bootstrap", "Node.js"],
+    items: ["HTML", "CSS", "Bootstrap", "Node.js", "React.js"],
   },
   {
     category: "Frameworks & Libraries",
@@ -23,15 +23,15 @@ export const skills = [
   },
   {
     category: "Databases",
-    items: ["MySQL", "PostgreSQL", "Oracle 12C", "MongoDB", "SQL", "NoSQL"],
+    items: ["RDBMS", "NoSQL", "MySQL", "PostgreSQL", "Oracle 12C", "MongoDB"],
   },
   {
     category: "Platforms & Tools",
-    items: ["Facebook Platform", "Jasper Report", "2C2P Payment", "Pay Apps"],
+    items: ["Facebook Platform", "Jasper Report", "2C2P Payment", "AWS", "Docker"],
   },
   {
     category: "Messaging, Cache & IoT",
-    items: ["Cache", "RabbitMQ", "MQTT", "IoT"],
+    items: ["Redis", "RabbitMQ", "MQTT", "IoT"],
   },
 ];
 
@@ -83,24 +83,31 @@ export const education = [
 
 export const certifications = [
   "Web Development",
-  "Android Basic",
+  "iOS/Android Intermediate",
   "Java SE",
   "Java EE",
-  "Spring Framework",
+  "Spring Framework, Spring Boot",
 ];
 
 export const projects = [
   {
-    name: "Hotecx Hotel Management",
-    type: "Hospitality",
-    items: ["Hotel Management Web App"],
+    name: "8 Identity Software",
+    type: "Enterprise",
+    items: ["Employee Management Web App", "Card reader android app (EMV card)"],
     color: "#0e9f6e",
     link: "https://your-link-here.com", // TODO: replace with actual link
   },
   {
-    name: "CCTV Project",
+    name: "Hotecx Hotel Management",
+    type: "Hospitality",
+    items: ["Hotel Management System", "Mini POS App"],
+    color: "#0e9f6e",
+    link: "https://your-link-here.com", // TODO: replace with actual link
+  },
+  {
+    name: "Samart Corporation",
     type: "Enterprise",
-    items: ["Smart CCTV Admin Web App"],
+    items: ["CCTV Management Web App"],
     color: "#ff5a1f",
     link: "https://your-link-here.com", // TODO: replace with actual link
   },
@@ -137,7 +144,7 @@ export const projects = [
     type: "Live Commerce",
     items: ["Live Sale App"],
     color: "#7e3af2",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "", // TODO: replace with actual link
   },
   {
     name: "Sein Daung Super Store",
@@ -147,11 +154,11 @@ export const projects = [
     link: "https://your-link-here.com", // TODO: replace with actual link
   },
   {
-    name: "9 One Pay",
+    name: "Shwe Bill Topup",
     type: "FinTech",
     items: ["Shwe Bill Topup App"],
     color: "#ff5a1f",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "https://shwebillpay.com/index.html", // TODO: replace with actual link
   },
   {
     name: "Shwe Goal Express",
