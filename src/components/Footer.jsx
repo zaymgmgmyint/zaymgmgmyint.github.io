@@ -11,7 +11,7 @@ export default function Footer() {
         </div>
 
         <p className="footer__tagline">
-          Senior Software Developer · Myanmar
+          Senior Software Engineer
         </p>
 
         <div className="footer__links">
@@ -33,7 +33,7 @@ export default function Footer() {
         </div>
 
         <p className="footer__copy">
-          © {new Date().getFullYear()} {personal.name}. Built with React & Vite.
+          © {new Date().getFullYear()} {personal.name}
         </p>
       </div>
     </footer>
