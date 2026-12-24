@@ -5,6 +5,7 @@ import "./Projects.css";
 
 const typeConfig = {
   "E-Commerce":    { bg: "#fef3c7", fg: "#92400e" },
+  "Hospitality":   { bg: "#fce7f3", fg: "#9d174d" },
   "Logistics":     { bg: "#d1fae5", fg: "#065f46" },
   "Healthcare":    { bg: "#fee2e2", fg: "#991b1b" },
   "Live Commerce": { bg: "#ede9fe", fg: "#5b21b6" },
@@ -87,10 +88,13 @@ export default function Projects() {
                   ))}
                 </ul>
 
-                <span className="projects__link projects__link--disabled" aria-disabled="true">
-                  View Project
-                  <ArrowIcon />
-                </span>
+                {project.link && (
+                  <a className="projects__link" href={project.link} target="_blank"
+                     rel="noopener noreferrer">
+                    View Project
+                    <ArrowIcon/>
+                  </a>
+                )}
               </div>
             );
           })}

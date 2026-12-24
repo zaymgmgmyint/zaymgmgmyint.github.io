@@ -18,7 +18,7 @@ export function useInView(threshold = 0.12) {
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, []);
+  }, [threshold]);
 
   return [ref, inView];
 }

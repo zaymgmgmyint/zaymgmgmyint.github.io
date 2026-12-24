@@ -68,7 +68,7 @@
 }
 
 .navbar__link:hover {
-  color: var(--primary);
+  color: var(--primary-text);
   background: var(--primary-light);
 }
 

@@ -1,8 +1,9 @@
 export const personal = {
   name: "Zay Maung Maung Myint",
-  title: "Lead Software Engineer",
+  title: "Senior Software Engineer (Tech Lead)",
   tagline: "8+ Years Building Reliable, Production-Grade Software",
-  bio: "Lead Software Engineer with 8+ years of experience shipping production software across e-commerce, fintech, healthcare, and enterprise domains. Focused on backend systems, technical leadership, and delivering reliable solutions that meet real organizational needs.",
+  bio: "I build backend systems with Java and Spring Boot, and lead teams to deliver them. " +
+    "8+ years of experience in e-commerce, fintech, healthcare, and enterprise software.",
   email: "zay.myint.mm@gmail.com",
   github: "https://github.com/zaymgmgmyint",
   location: "Thailand",
@@ -27,7 +28,7 @@ export const skills = [
   },
   {
     category: "Platforms & Tools",
-    items: ["Facebook Platform", "Jasper Report", "2C2P Payment", "AWS", "Docker"],
+    items: ["Facebook Platform", "Jasper Report", "2C2P Payment", "AWS", "Docker", "Nginx", "Keycloak"],
   },
   {
     category: "Messaging, Cache & IoT",
@@ -37,20 +38,32 @@ export const skills = [
 
 export const experience = [
   {
-    period: "2023 – Present",
-    company: "8 Identity Software Co., Ltd",
-    role: "Lead Software Engineer",
+    period: "2025 – Present",
+    company: "8 Identity Software Co., Ltd", // https://www.8i.co.th/
+    role: "Senior Software Engineer (Tech Lead)",
     current: true,
   },
   {
+    period: "2024 – 2025",
+    company: "PI EIS Insurance Technology Co., Ltd", // https://www.pi-eis.co.jp/en/
+    role: "Senior Software Engineer (Team Lead)",
+    current: false,
+  },
+  {
+    period: "2023 – 2024",
+    company: "Innoflex Solution Co., Ltd", // https://www.innoflexsolution.com/
+    role: "Senior Software Engineer",
+    current: false,
+  },
+  {
     period: "2019 – 2022",
-    company: "AdventSoft Software Co., Ltd",
+    company: "AdventSoft Software Co., Ltd", //
     role: "Senior Java Developer",
     current: false,
   },
   {
     period: "2017 – 2019",
-    company: "FPT Software Myanmar Co., Ltd",
+    company: "FPT Software Myanmar Co., Ltd", // https://fpt.com/en
     role: "Java Developer",
     current: false,
   },
@@ -95,49 +108,49 @@ export const projects = [
     type: "Enterprise",
     items: ["Employee Management Web App", "Card reader android app (EMV card)"],
     color: "#0e9f6e",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "", // TODO: replace with actual link
   },
   {
     name: "Hotecx Hotel Management",
     type: "Hospitality",
     items: ["Hotel Management System", "Mini POS App"],
     color: "#0e9f6e",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "https://hotecx.com/th/", // TODO: replace with actual link
   },
   {
     name: "Samart Corporation",
     type: "Enterprise",
     items: ["CCTV Management Web App"],
     color: "#ff5a1f",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "", // TODO: replace with actual link
   },
   {
     name: "Pro1 Ecommerce & Member",
     type: "E-Commerce",
     items: ["Ecommerce App", "Ecommerce Website", "Member App"],
     color: "#1a56db",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "https://pro1globalhomecenter.com/", // TODO: replace with actual link
   },
   {
     name: "One2One Delivery",
     type: "Logistics",
     items: ["Delivery App", "Merchant Web App"],
     color: "#0e9f6e",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "", // TODO: replace with actual link
   },
   {
     name: "Health Care Information System (On Doctor)",
     type: "Healthcare",
     items: ["Customer App", "Doctor App", "Support App"],
     color: "#e02424",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "", // TODO: replace with actual link
   },
   {
     name: "Linn It Mart",
     type: "E-Commerce",
     items: ["Ecommerce App", "Ecommerce Website"],
     color: "#1a56db",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "https://shop.linn.com.mm/", // TODO: replace with actual link
   },
   {
     name: "Expo Live",
@@ -151,48 +164,48 @@ export const projects = [
     type: "E-Commerce",
     items: ["Ecommerce App"],
     color: "#1a56db",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "", // TODO: replace with actual link
   },
   {
     name: "Shwe Bill Topup",
     type: "FinTech",
     items: ["Shwe Bill Topup App"],
     color: "#ff5a1f",
-    link: "https://shwebillpay.com/index.html", // TODO: replace with actual link
+    link: "https://shwebillpay.com/index.html",
   },
   {
     name: "Shwe Goal Express",
     type: "Transport",
     items: ["Bus Ticket App"],
     color: "#0e9f6e",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "", // TODO: replace with actual link
   },
   {
     name: "365 Plus",
     type: "Entertainment",
     items: ["365 Plus App"],
     color: "#7e3af2",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "", // TODO: replace with actual link
   },
   {
     name: "Lan Thit",
     type: "CRM",
     items: ["CRM Web App"],
     color: "#ff5a1f",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "", // TODO: replace with actual link
   },
   {
     name: "Burma Charity",
     type: "Non-Profit",
     items: ["Charity App"],
     color: "#e02424",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "", // TODO: replace with actual link
   },
   {
     name: "Hitachi",
     type: "Enterprise",
     items: ["Employee Management Web App"],
     color: "#0e9f6e",
-    link: "https://your-link-here.com", // TODO: replace with actual link
+    link: "", // TODO: replace with actual link
   },
 ];

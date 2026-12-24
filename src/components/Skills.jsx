@@ -11,7 +11,7 @@ export default function Skills() {
         <span className="section-label">What I Know</span>
         <h2 className="section-title">Technical Skills</h2>
         <p className="section-desc">
-          A versatile stack built across 5+ years of professional development,
+          A versatile stack built across 8+ years of professional development,
           from backend systems to cloud integrations.
         </p>
 

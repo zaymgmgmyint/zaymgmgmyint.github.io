@@ -11,7 +11,7 @@ export default function Experience() {
         <span className="section-label">My Journey</span>
         <h2 className="section-title">Experience & Education</h2>
         <p className="section-desc">
-          A decade of growth — from OJT engineer to senior developer across
+          8+ years of growth — from OJT engineer to tech lead across
           multiple industries and tech stacks.
         </p>
 

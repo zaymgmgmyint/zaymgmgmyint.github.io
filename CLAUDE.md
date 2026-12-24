@@ -72,4 +72,4 @@ Dark mode overrides for elements that use `var(--text-primary)` as a background 
 
 ## Known TODOs
 
-- All `link` fields in `projects` in `portfolio.js` are placeholder `"https://your-link-here.com"`. **"View Project" links are intentionally disabled** (rendered as `<span>` in `Projects.jsx:88`). To re-enable: change `<span>` back to `<a href={project.link} target="_blank" rel="noopener noreferrer">` and replace placeholder URLs in `portfolio.js`.
+- Most `link` fields in `projects` in `portfolio.js` are empty (`""`). `Projects.jsx` shows "View Project" only when a project has a link, so add the real URL there to show it.

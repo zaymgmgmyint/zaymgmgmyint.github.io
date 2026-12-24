@@ -11,7 +11,7 @@ export default function Footer() {
         </div>
 
         <p className="footer__tagline">
-          Senior Software Engineer
+          {personal.title}
         </p>
 
         <div className="footer__links">

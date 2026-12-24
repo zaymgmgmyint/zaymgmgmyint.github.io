@@ -6,6 +6,7 @@
 
 :root {
   --primary: #1a56db;
+  --primary-text: #1a56db;
   --primary-dark: #1040a0;
   --primary-light: #e8f0fd;
   --accent: #0e9f6e;
@@ -25,6 +26,7 @@
 }
 
 [data-theme="dark"] {
+  --primary-text: #60a5fa;
   --primary-light: #1e3a5f;
   --text-primary: #f1f5f9;
   --text-secondary: #94a3b8;

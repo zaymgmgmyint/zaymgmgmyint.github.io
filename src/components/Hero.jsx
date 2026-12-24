@@ -1,8 +1,8 @@
-import { personal, experience } from "../data/portfolio";
+import { personal, experience, projects } from "../data/portfolio";
 import "./Hero.css";
 
 const currentJob = experience.find((e) => e.current);
-const techAndTools = ["Java", "Spring Boot", "TypeScript", "React", "MySQL", "PostgreSQL", "Cache", "MQTT", "DevOps"];
+const techAndTools = ["Java", "Spring Boot", "PostgreSQL", "MySQL", "Redis", "MQTT", "Keycloak", "Docker", "Nginx", "TypeScript", "React"];
 
 export default function Hero() {
   return (
@@ -20,12 +20,12 @@ export default function Hero() {
             </div>
             <div className="hero__stat-divider" />
             <div className="hero__stat">
-              <span className="hero__stat-num">12+</span>
+              <span className="hero__stat-num">{projects.length}</span>
               <span className="hero__stat-label">Projects Shipped</span>
             </div>
             <div className="hero__stat-divider" />
             <div className="hero__stat">
-              <span className="hero__stat-num">4</span>
+              <span className="hero__stat-num">{experience.length}</span>
               <span className="hero__stat-label">Companies</span>
             </div>
           </div>
@@ -34,7 +34,7 @@ export default function Hero() {
             <a href="#projects" className="btn btn--primary">
               View My Work
             </a>
-            <a href="mailto:zaymaungmaungmyint.info@gmail.com" className="btn btn--outline">
+            <a href={`mailto:${personal.email}`} className="btn btn--outline">
               Get In Touch
             </a>
           </div>

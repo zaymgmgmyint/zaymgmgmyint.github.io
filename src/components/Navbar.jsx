@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { personal } from "../data/portfolio";
 import { useTheme } from "../hooks/useTheme";
 import "./Navbar.css";
 
@@ -42,7 +43,7 @@ export default function Navbar() {
           ))}
           <li>
             <a
-              href="mailto:zaymaungmaungmyint.info@gmail.com"
+              href={`mailto:${personal.email}`}
               className="navbar__cta"
               onClick={() => setMenuOpen(false)}
             >

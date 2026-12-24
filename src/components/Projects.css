@@ -163,20 +163,13 @@
   gap: 5px;
   font-size: 13px;
   font-weight: 600;
-  color: var(--primary);
+  color: var(--primary-text);
   transition: gap 0.15s;
   align-self: flex-start;
 }
 
 .projects__link:hover {
   gap: 8px;
-}
-
-.projects__link--disabled {
-  color: var(--text-light);
-  opacity: 0.45;
-  cursor: not-allowed;
-  pointer-events: none;
 }
 
 @media (max-width: 600px) {

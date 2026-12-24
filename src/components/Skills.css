@@ -61,7 +61,7 @@
 .skills__tag:hover {
   background: var(--primary-light);
   border-color: var(--primary);
-  color: var(--primary);
+  color: var(--primary-text);
 }
 
 @media (max-width: 600px) {
