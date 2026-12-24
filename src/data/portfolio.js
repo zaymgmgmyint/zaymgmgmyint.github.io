@@ -2,8 +2,8 @@ export const personal = {
   name: "Zay Maung Maung Myint",
   title: "Senior Software Engineer (Tech Lead)",
   tagline: "8+ Years Building Reliable, Production-Grade Software",
-  bio: "I build backend systems with Java and Spring Boot, and lead teams to deliver them. " +
-    "8+ years of experience in e-commerce, fintech, healthcare, and enterprise software.",
+  bio: "I build end-to-end software systems, from backend services and web apps to connected devices, " +
+    "and lead the teams that deliver them. 8+ years of experience in e-commerce, fintech, healthcare, IoT systems and enterprise software.",
   email: "zay.myint.mm@gmail.com",
   github: "https://github.com/zaymgmgmyint",
   location: "Thailand",
